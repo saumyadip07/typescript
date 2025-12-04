@@ -9,3 +9,7 @@ Problems of Javascript :
 Typescript does --->
 1. Type Checker
 2. maintain the code consistancy
+
+How Typescript works---->
+
+TS code -> lexer (do tokenize) -> parser (create AST) -> Binder (Symbol table,parent pointer, flow node) -> Checker (syntax check) -> Emmitter (strip of the types and convert to js) ->JS
